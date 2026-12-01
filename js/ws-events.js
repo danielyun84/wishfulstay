@@ -16,7 +16,7 @@ var WS_EVENTS = [
     link: 'event_04.html'
   },
   {
-    kind: 'event', status: 'open',
+    kind: 'event', status: 'done',   // 2026-12-02 대장 : 행사 종료
     series: '인문학 강연 #01', label: '인문학 시리즈 #01',
     title: '이 시대에 나는 왜 불안을 느끼는가',
     when: '2026. 11. 29 (일) 17:00', where: '제이드밀 지하 1층',
