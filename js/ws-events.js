@@ -7,6 +7,14 @@
    ================================================================ */
 var WS_EVENTS = [
   {
+    kind: 'club', status: 'open', badge: '판매 중',   // 2026-12-06 미리보기 : 다짐일기 말굽액자 상세페이지
+    series: '다짐일기 말굽액자', label: '2027 새해선물',
+    title: '다짐일기 말굽액자',
+    when: '', where: '', who: '33,000원',
+    image: 'images/diary/diary_card_v2.jpg',
+    link: 'diary.html'
+  },
+  {
     kind: 'event', status: 'open',   // 2026-11-27 인문학 강연 #02
     series: '인문학 강연 #02', label: '인문학 시리즈 #02',
     title: '반복의 힘, 루틴을 성장으로 바꾸다',
