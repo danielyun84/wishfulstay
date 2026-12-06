@@ -15,7 +15,7 @@ var WS_EVENTS = [
     link: 'diary.html'
   },
   {
-    kind: 'event', status: 'open',   // 2026-11-27 인문학 강연 #02
+    kind: 'event', status: 'done',   // 2026-11-27 인문학 강연 #02 / 2026-12-06 대장 : 행사 종료
     series: '인문학 강연 #02', label: '인문학 시리즈 #02',
     title: '반복의 힘, 루틴을 성장으로 바꾸다',
     when: '2026. 12. 6 (일) 17:00', where: '제이드밀 지하 1층',
